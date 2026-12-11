@@ -1,6 +1,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=22EBF7&size=25&center=false&lines=hey!+its+Yiska...;"/>
  
-<p>- <i>I'm an Informatics Graduate from Sanata Dharma University. My passion lies in Data Science, Machine learning, and I am dedicated to expanding my knowledge and skills in this field. To enhance my learning. I am always open to new opportunities and connections within the tech community.
+<p>- <i>I'm an Informatics Graduate from Sanata Dharma University. My passion lies in Web development, Data Science, Machine learning, and I am dedicated to expanding my knowledge and skills in this field. To enhance my learning. I am always open to new opportunities and connections within the tech community.
 </i></p>
 
 
